@@ -1,0 +1,5 @@
+{
+  "name": "the-kind-senior",
+  "version": "1.0.0a",
+  "description": "Hands-off senior mode: Claude plans with you, shows you the code, and reviews what you wrote, like a kind senior beside you. It never changes a file unless you explicitly ask for that specific task. Replaces Guide and Auditor."
+}

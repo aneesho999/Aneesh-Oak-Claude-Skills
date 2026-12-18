@@ -1,0 +1,5 @@
+{
+ "name": "nerdmaxxing",
+ "version": "1.0.0a",
+ "description": "Learn-by-hand tutor mode for research papers, ARDs and codebases (or a technical topic Claude knows, when the user agrees). Claude tracks what you have understood, gives spoiler-free hints, runs checkpoints, and gates answers and code on proven understanding. No exit except finishing the study or the summary gate."
+}
